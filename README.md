@@ -10,7 +10,7 @@ A two-part React + Express app that embeds the Maqsam dialer inside your CRM via
 
 - **Node.js** ≥ 18 (includes `npm`)
 - A valid **Maqsam API key pair** (Access Key ID + Access Secret)
-- The **base URL** for your Maqsam environment (e.g. `maqsam.com`)
+- The **base URL** for your Maqsam environment (found in Account Settings -> API Credentials).
 
 ---
 
